@@ -15,3 +15,11 @@
 
     app/console doctrine:database:create
     app/console doctrine:schema:update --force
+
+### Step 4 — Change configuration if needed
+
+    app/config/parameters.yml
+
+### Step 5 — Run
+
+    app/console server:run

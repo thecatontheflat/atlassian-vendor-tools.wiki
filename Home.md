@@ -1,1 +1,6 @@
-Welcome to the atlassian-marketplace-tools wiki!
+# Features
+
+### Importing License Data
+### Importing Sales Data
+### New Sale Notification
+### Transactional Emails

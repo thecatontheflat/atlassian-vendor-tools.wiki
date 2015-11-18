@@ -1,4 +1,4 @@
-# Importing Sales Data
+# Import
 
 In order to import sales data to the system, run this command:
 

@@ -1,4 +1,4 @@
-# Importing
+# Import
 
 In order to import license data to the system, run this command:
 

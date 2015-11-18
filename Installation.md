@@ -9,6 +9,7 @@
 
 ### Step 2 — Install dependencies
 
+    cd project/folder
     composer install
 
 ### Step 3 — Create DB & Schema
@@ -18,8 +19,10 @@
 
 ### Step 4 — Change configuration if needed
 
+Edit this file
+
     app/config/parameters.yml
 
 ### Step 5 — Run
 
-    app/console server:run
+    app/console server:run --env=prod
